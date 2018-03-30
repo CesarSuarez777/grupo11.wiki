@@ -1,2 +1,0 @@
-# Entrevista 1
-https://docs.google.com/document/d/1_KmtaL4zk9RPgIt2yPMgMH8R5HtestOX7973283GoQo/edit?ts=5abd9a78[LinkEntrevista](http://blogs.unlp.edu.ar/ingenieria2/files/2017/03/01-Presentacion-inicial.pdf)
